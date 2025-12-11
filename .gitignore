@@ -1,0 +1,8 @@
+﻿# File: .gitignore | Purpose: Ignore build and environment artifacts | TODO: refine | Author: TBD | Date: TBD
+node_modules/
+dist/
+.env
+target/
+.idea/
+.vscode/
+.DS_Store

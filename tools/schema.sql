@@ -1,0 +1,4 @@
+﻿-- File: schema.sql | Purpose: Database schema placeholder | TODO: implement | Author: TBD | Date: TBD
+-- TODO: CREATE TABLE notes (id, title, content, tags, created_at)
+-- TODO: CREATE TABLE tags (id, name, color)
+-- TODO: CREATE TABLE trackers (id, note_id, status, updated_at)

@@ -1,0 +1,5 @@
+﻿// File: .prettierrc | Purpose: Prettier config placeholder | TODO: implement | Author: TBD | Date: TBD
+{
+  "singleQuote": true,
+  "semi": true
+}

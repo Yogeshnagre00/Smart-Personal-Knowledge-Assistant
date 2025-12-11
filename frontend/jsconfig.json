@@ -1,0 +1,6 @@
+﻿/* File: jsconfig.json | Purpose: JS project config placeholder | TODO: implement | Author: TBD | Date: TBD */
+{
+  "compilerOptions": {
+    "baseUrl": "./src"
+  }
+}

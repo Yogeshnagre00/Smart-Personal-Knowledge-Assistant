@@ -1,0 +1,10 @@
+﻿/* File: frontend/package.json | Purpose: Frontend package placeholder | TODO: implement | Author: TBD | Date: TBD */
+{
+  "name": "pka-frontend",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "echo frontend dev placeholder",
+    "build": "echo frontend build placeholder",
+    "preview": "echo frontend preview placeholder"
+  }
+}

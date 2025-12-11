@@ -1,0 +1,10 @@
+﻿/* File: package.json | Purpose: Root package metadata placeholder | TODO: implement | Author: TBD | Date: TBD */
+{
+  "name": "pka-mui",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "echo placeholder dev",
+    "build": "echo placeholder build",
+    "preview": "echo placeholder preview"
+  }
+}

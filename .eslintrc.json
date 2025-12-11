@@ -1,0 +1,6 @@
+﻿/* File: .eslintrc.json | Purpose: ESLint config placeholder | TODO: implement | Author: TBD | Date: TBD */
+{
+  "env": { "browser": true, "es2021": true },
+  "extends": ["eslint:recommended", "plugin:react/recommended"],
+  "settings": { "react": { "version": "detect" } }
+}
